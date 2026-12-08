@@ -41,7 +41,7 @@ gcc "main function.c" expenses.c budget.c -o tracker
 ./tracker
 
 
-### 2. Web Dashboard GUI
+   2. Web Dashboard GUI
 1. Navigate to the project folder on your computer.
 2. Double-click `index.html` to open the dashboard directly in any web browser (Chrome, Edge, Firefox, etc.).
 
